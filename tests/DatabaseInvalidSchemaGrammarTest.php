@@ -2,7 +2,7 @@
 
 namespace Tests;
 
-use Dyrynda\Database\Exceptions\UnknownGrammarClass;
+use EdipoElwes\Database\Exceptions\UnknownGrammarClass;
 use Illuminate\Database\Connection;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Schema\Grammars\SqlServerGrammar;

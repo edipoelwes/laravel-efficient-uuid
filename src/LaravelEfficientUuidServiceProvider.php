@@ -1,8 +1,8 @@
 <?php
 
-namespace Dyrynda\Database;
+namespace EdipoElwes\Database;
 
-use Dyrynda\Database\Exceptions\UnknownGrammarClass;
+use EdipoElwes\Database\Exceptions\UnknownGrammarClass;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Schema\ColumnDefinition;
 use Illuminate\Database\Schema\Grammars\Grammar;

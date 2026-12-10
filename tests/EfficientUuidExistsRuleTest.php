@@ -2,7 +2,7 @@
 
 namespace Tests;
 
-use Dyrynda\Database\Rules\EfficientUuidExists;
+use EdipoElwes\Database\Rules\EfficientUuidExists;
 use PHPUnit\Framework\Attributes\Test;
 use Ramsey\Uuid\Uuid;
 use Tests\Fixtures\EfficientUuidPost;

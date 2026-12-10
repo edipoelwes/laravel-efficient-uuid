@@ -1,13 +1,13 @@
 <?php
 
-namespace Dyrynda\Database\Rules;
+namespace EdipoElwes\Database\Rules;
 
 use Illuminate\Contracts\Validation\Rule;
 use Ramsey\Uuid\Uuid;
 
 class EfficientUuidExists implements Rule
 {
-    /** @var \Dyrynda\Database\GeneratesUuid */
+    /** @var \Dyrynda\Database\Support\GeneratesUuid */
     protected $model;
 
     /** @var string */

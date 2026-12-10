@@ -1,6 +1,6 @@
 <?php
 
-namespace Dyrynda\Database\Exceptions;
+namespace EdipoElwes\Database\Exceptions;
 
 class UnknownGrammarClass extends \Exception
 {

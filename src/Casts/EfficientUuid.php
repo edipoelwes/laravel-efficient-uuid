@@ -1,6 +1,6 @@
 <?php
 
-namespace Dyrynda\Database\Casts;
+namespace EdipoElwes\Database\Casts;
 
 use Illuminate\Contracts\Database\Eloquent\CastsAttributes;
 use Ramsey\Uuid\Uuid;
