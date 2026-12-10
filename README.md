@@ -6,7 +6,7 @@
 [![License](https://poser.pugx.org/edipoelwes/laravel-efficient-uuid/license)](https://packagist.org/packages/edipoelwes/laravel-efficient-uuid)
 
 > [!NOTE]
-> This is a maintained fork of `dyrynda/laravel-efficient-uuid` with support for Laravel 12.x and 13.x (PHP 8.2+; Laravel 13 requires PHP 8.3+). The namespace (`Dyrynda\Database`) and behaviour are unchanged, so migrating requires no code changes:
+> This is a maintained fork of `dyrynda/laravel-efficient-uuid` with support for Laravel 12.x and 13.x (PHP 8.2+; Laravel 13 requires PHP 8.3+). Behaviour is unchanged, but the namespace is now `EdipoElwes\Database` (it was `Dyrynda\Database`). After installing, replace the imports of this package in your code (`GeneratesUuid` still comes from `dyrynda/laravel-model-uuid` and keeps its `Dyrynda\Database\Support` namespace):
 >
 > ```bash
 > composer remove dyrynda/laravel-efficient-uuid
@@ -44,7 +44,7 @@ Register the service provider in your `config/app.php` configuration file:
 ```php
 'providers' => [
     ...
-    Dyrynda\Database\LaravelEfficientUuidServiceProvider::class,
+    EdipoElwes\Database\LaravelEfficientUuidServiceProvider::class,
 ],
 ```
 
@@ -71,7 +71,7 @@ You will need to add a cast to your model when using [laravel-model-uuid](https:
 
 namespace App;
 
-use Dyrynda\Database\Casts\EfficientUuid;
+use EdipoElwes\Database\Casts\EfficientUuid;
 use Dyrynda\Database\Support\GeneratesUuid;
 use Illuminate\Database\Eloquent\Model;
 
@@ -99,7 +99,7 @@ Post::whereUuid('25b112a9-499a-4627-9ea0-72cd8694aee3')->first();
 Should you wish to use the efficient UUID column as part of your validation strategy, you may use the `EfficientUuidExists` rule as normal.
 
 ```php
-use Dyrynda\Database\Rules\EfficientUuidExists;
+use EdipoElwes\Database\Rules\EfficientUuidExists;
 
 public function update(Request $request, User $user)
 {

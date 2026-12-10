@@ -2,7 +2,7 @@
 
 namespace Tests;
 
-use Dyrynda\Database\LaravelEfficientUuidServiceProvider;
+use EdipoElwes\Database\LaravelEfficientUuidServiceProvider;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 

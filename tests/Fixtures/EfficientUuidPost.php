@@ -2,7 +2,7 @@
 
 namespace Tests\Fixtures;
 
-use Dyrynda\Database\Casts\EfficientUuid;
+use EdipoElwes\Database\Casts\EfficientUuid;
 use Dyrynda\Database\Support\GeneratesUuid;
 use Illuminate\Database\Eloquent\Model;
 
