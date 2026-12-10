@@ -17,6 +17,16 @@ class TestCase extends \Orchestra\Testbench\TestCase
         $this->setupDatabase($this->app);
     }
 
+    protected function defineEnvironment($app)
+    {
+        $app['config']->set('database.default', 'testing');
+        $app['config']->set('database.connections.testing', [
+            'driver' => 'sqlite',
+            'database' => ':memory:',
+            'prefix' => '',
+        ]);
+    }
+
     protected function getPackageProviders($app)
     {
         return [

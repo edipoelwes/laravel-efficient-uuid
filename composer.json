@@ -1,9 +1,8 @@
 {
-    "name": "dyrynda/laravel-efficient-uuid",
+    "name": "edipoelwes/laravel-efficient-uuid",
     "type": "utility",
     "description": "A package to extend Laravel migrations adding a more efficient storage of UUID fields in your database",
     "license": "MIT",
-    "abandoned": "dyrynda/laravel-model-uuid",
     "authors": [
         {
             "name": "Michael Dyrynda",
@@ -12,18 +11,18 @@
         }
     ],
     "require": {
-        "php": "^8.1",
-        "dyrynda/laravel-model-uuid": "^7.0",
-        "illuminate/container": "^10.0",
-        "illuminate/contracts": "^10.0",
-        "illuminate/database": "^10.0",
+        "php": "^8.2",
+        "dyrynda/laravel-model-uuid": "^8.3",
+        "illuminate/container": "^12.0|^13.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/database": "^12.0|^13.0",
         "ramsey/uuid": "^4.7"
     },
     "require-dev": {
-        "laravel/legacy-factories": "^1.3",
-        "mockery/mockery": "^1.4.4",
-        "orchestra/testbench": "^8.0",
-        "phpunit/phpunit": "^9.6.0 || ^10.0.7"
+        "laravel/legacy-factories": "^1.4.2",
+        "mockery/mockery": "^1.6",
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpunit/phpunit": "^11.5.50|^12.5"
     },
     "autoload": {
         "psr-4": {
@@ -42,7 +41,10 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "5.x-dev"
+            "dev-main": "6.x-dev"
         }
+    },
+    "replace": {
+        "dyrynda/laravel-efficient-uuid": "*"
     }
 }

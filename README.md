@@ -1,13 +1,19 @@
 # Laravel Efficient UUIDs
 
-[![Build Status](https://github.com/michaeldyrynda/laravel-nullable-fields/workflows/run-tests/badge.svg)](https://github.com/michaeldyrynda/laravel-nullable-fields/actions?query=workflow%3Arun-tests)
-[![Latest Stable Version](https://poser.pugx.org/dyrynda/laravel-efficient-uuid/v/stable)](https://packagist.org/packages/dyrynda/laravel-efficient-uuid)
-[![Total Downloads](https://poser.pugx.org/dyrynda/laravel-efficient-uuid/downloads)](https://packagist.org/packages/dyrynda/laravel-efficient-uuid)
-[![License](https://poser.pugx.org/dyrynda/laravel-efficient-uuid/license)](https://packagist.org/packages/dyrynda/laravel-efficient-uuid)
-[![Buy us a tree](https://img.shields.io/badge/Treeware-%F0%9F%8C%B3-lightgreen)](https://plant.treeware.earth/michaeldyrynda/laravel-efficient-uuid)
+[![Build Status](https://github.com/edipoelwes/laravel-efficient-uuid/workflows/run-tests/badge.svg)](https://github.com/edipoelwes/laravel-efficient-uuid/actions?query=workflow%3Arun-tests)
+[![Latest Stable Version](https://poser.pugx.org/edipoelwes/laravel-efficient-uuid/v/stable)](https://packagist.org/packages/edipoelwes/laravel-efficient-uuid)
+[![Total Downloads](https://poser.pugx.org/edipoelwes/laravel-efficient-uuid/downloads)](https://packagist.org/packages/edipoelwes/laravel-efficient-uuid)
+[![License](https://poser.pugx.org/edipoelwes/laravel-efficient-uuid/license)](https://packagist.org/packages/edipoelwes/laravel-efficient-uuid)
 
-> [!IMPORTANT]
-> If you need support for Laravel 11.x and above, the functionality of this package has been combined with [laravel-model-uuid](https://github.com/michaeldyrynda/laravel-model-uuid).
+> [!NOTE]
+> This is a maintained fork of `dyrynda/laravel-efficient-uuid` with support for Laravel 12.x and 13.x (PHP 8.2+; Laravel 13 requires PHP 8.3+). The namespace (`Dyrynda\Database`) and behaviour are unchanged, so migrating requires no code changes:
+>
+> ```bash
+> composer remove dyrynda/laravel-efficient-uuid
+> composer require edipoelwes/laravel-efficient-uuid
+> ```
+>
+> The package declares `replace` for `dyrynda/laravel-efficient-uuid`, so both cannot be installed together.
 
 ## Introduction
 
@@ -30,7 +36,7 @@ Using UUIDs in Laravel is made super simple in combination with [laravel-model-u
 This package is installed via [Composer](https://getcomposer.org/). To install, run the following command.
 
 ```bash
-composer require dyrynda/laravel-efficient-uuid
+composer require edipoelwes/laravel-efficient-uuid
 ```
 
 Register the service provider in your `config/app.php` configuration file:
@@ -111,7 +117,7 @@ public function update(Request $request, User $user)
 
 If you are having general issues with this package, feel free to contact me on [Twitter](https://twitter.com/michaeldyrynda).
 
-If you believe you have found an issue, please report it using the [GitHub issue tracker](https://github.com/michaeldyrynda/laravel-efficient-uuid/issues), or better yet, fork the repository and submit a pull request.
+If you believe you have found an issue, please report it using the [GitHub issue tracker](https://github.com/edipoelwes/laravel-efficient-uuid/issues), or better yet, fork the repository and submit a pull request.
 
 If you're using this package, I'd love to hear your thoughts. Thanks!
 
